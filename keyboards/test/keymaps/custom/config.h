@@ -18,7 +18,7 @@
 
 #define TAPPING_TERM_PER_KEY
 
-#define DEBOUNCE 12  // milliseconds
+// Use the standard QMK debounce time (default: 5 ms).
 
 
 #ifdef VIA_ENABLE

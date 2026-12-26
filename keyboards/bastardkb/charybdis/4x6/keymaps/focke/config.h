@@ -18,7 +18,7 @@
 
 #define TAPPING_TERM_PER_KEY
 
-#define DEBOUNCE 12  // milliseconds
+// Use the standard QMK debounce time (default: 5 ms).
 
 #define CHARYBDIS_DRAGSCROLL_REVERSE_Y
 #define CHARYBDIS_MINIMUM_DEFAULT_DPI 800
